@@ -1,0 +1,130 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    scroll-behavior: smooth;
+  }
+  
+  section {
+    height: 100vh;
+    padding: 40px;
+  }
+  
+  .hero {
+    background: linear-gradient(to right, #4e73df, #1cc88a);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+  }
+  
+  .parallax {
+    font-size: 3rem;
+    transition: transform 0.2s;
+  }
+  
+  /* Sidebar */
+  .hamburger {
+    position: fixed;
+    top: 20px;
+    left: 20px;
+    font-size: 30px;
+    cursor: pointer;
+    z-index: 1000;
+  }
+  
+  .sidebar {
+    position: fixed;
+    left: -200px;
+    top: 0;
+    width: 200px;
+    height: 100%;
+    background: #333;
+    padding-top: 60px;
+    transition: 0.3s;
+  }
+  
+  .sidebar a {
+    display: block;
+    padding: 10px;
+    color: white;
+    text-decoration: none;
+  }
+  
+  .sidebar a:hover {
+    background: #555;
+  }
+  
+  .sidebar.active {
+    left: 0;
+  }
+  
+  /* Projects Hover */
+  .project-card {
+    background: #ddd;
+    padding: 20px;
+    margin: 10px;
+    transition: transform 0.3s, background 0.3s;
+  }
+  
+  .project-card:hover {
+    transform: scale(1.1);
+    background: #4e73df;
+    color: white;
+  }
+  .skills-container {
+    width: 60%;
+    margin: auto;
+  }
+  
+  .skill {
+    margin: 20px 0;
+  }
+  
+  .skill h3 {
+    margin-bottom: 5px;
+  }
+  
+  .skill-bar {
+    width: 100%;
+    background-color: #ddd;
+    border-radius: 20px;
+    overflow: hidden;
+  }
+  
+  .skill-level {
+    height: 20px;
+    border-radius: 20px;
+  }
+  
+  /* Individual skill levels */
+  .html { width: 90%; background: #e34c26; }
+  .css { width: 85%; background: #264de4; }
+  .js { width: 75%; background: #f0db4f; }
+  .edp { width: 70%; background: #4caf50; }
+  
+  #contact {
+    text-align: center;
+    padding: 40px 0;
+  }
+  
+  .contact-container p {
+    margin-bottom: 20px;
+  }
+  
+  .social-links a {
+    display: inline-block;
+    margin: 10px 15px;
+    padding: 10px 20px;
+    background-color: #333;
+    color: white;
+    text-decoration: none;
+    border-radius: 25px;
+    transition: 0.3s;
+  }
+  
+  .social-links a:hover {
+    background-color: #4caf50;
+    transform: scale(1.1);
+  }
+  
